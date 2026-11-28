@@ -6,6 +6,7 @@
     slug: document.getElementById('post-slug'),
     date: document.getElementById('post-date'),
     summary: document.getElementById('post-summary'),
+    tags: document.getElementById('post-tags'),
     authors: document.getElementById('post-authors'),
     affiliation: document.getElementById('post-affiliation'),
     body: document.getElementById('post-body'),
@@ -234,6 +235,7 @@
       slug: slugify(elements.slug.value),
       date: elements.date.value,
       summary: elements.summary.value.trim(),
+      tags: elements.tags.value.trim(),
       authors: elements.authors.value.trim(),
       affiliation: elements.affiliation.value.trim(),
       body: elements.body.value,
@@ -247,6 +249,7 @@
     elements.slug.value = post.slug || '';
     elements.date.value = post.date || '';
     elements.summary.value = post.summary || '';
+    elements.tags.value = post.tags || '';
     elements.authors.value = post.authors || 'Arda Uzunoğlu';
     elements.affiliation.value = post.affiliation || 'Johns Hopkins University';
     elements.body.value = post.body || '';
@@ -327,12 +330,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${escapeHtml(post.title)} — Arda Uzunoğlu</title>
     <meta name="description" content="${escapeHtml(post.summary)}">
-    <link rel="stylesheet" href="../../styles.css?v=20261006-1">
+    <link rel="stylesheet" href="../../styles.css?v=20261128-2">
     <script>document.documentElement.classList.add('reader-locked');<\/script>
   </head>
-  <body class="benshi-home subpage" data-reader-protected>
+  <body class="subpage" data-reader-protected>
     <main class="profile-page">
       <nav class="profile-nav" aria-label="Primary navigation">
+        <a class="nav-brand" href="../../index.html">Arda Uzunoğlu</a>
         <a href="../../index.html">home</a>
         <a class="active" href="../index.html">blog</a>
         <a href="../../awards/index.html">more</a>
@@ -421,10 +425,13 @@ ${renderedBody.split('\n').map(line => `          ${line}`).join('\n')}
 
   function createIndexEntry(post) {
     const monthValue = post.date ? post.date.slice(0, 7) : '';
-    return `<a class="blog-entry" href="./${escapeHtml(post.slug)}/index.html">
+    const tags = (post.tags || '').split(',').map(tag => tag.trim().toLowerCase()).filter(Boolean);
+    const tagAttr = tags.length ? ` data-tags="${escapeHtml(tags.join(', '))}"` : '';
+    const tagRow = tags.length ? `\n    <p class="post-tags">${tags.map(tag => `<span class="post-tag">${escapeHtml(tag)}</span>`).join('')}</p>` : '';
+    return `<a class="blog-entry"${tagAttr} href="./${escapeHtml(post.slug)}/index.html">
   <div>
     <h2>${escapeHtml(post.title)}</h2>
-    <p>${escapeHtml(post.summary)}</p>
+    <p>${escapeHtml(post.summary)}</p>${tagRow}
   </div>
   <time datetime="${escapeHtml(monthValue)}">${escapeHtml(formatMonth(post.date))}</time>
 </a>`;
@@ -733,7 +740,7 @@ ${renderedBody.split('\n').map(line => `          ${line}`).join('\n')}
     }
   });
 
-  [elements.title, elements.slug, elements.date, elements.summary, elements.authors, elements.affiliation, elements.body].forEach(element => {
+  [elements.title, elements.slug, elements.date, elements.summary, elements.tags, elements.authors, elements.affiliation, elements.body].forEach(element => {
     element.addEventListener('input', () => {
       if (element === elements.title && !slugWasEdited) elements.slug.value = slugify(elements.title.value);
       if (element === elements.slug) slugWasEdited = true;

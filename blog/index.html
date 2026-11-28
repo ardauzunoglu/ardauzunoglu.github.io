@@ -5,38 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Arda Uzunoğlu — Blog</title>
     <meta name="description" content="Writing by Arda Uzunoğlu.">
-    <link rel="stylesheet" href="../styles.css?v=20261005-2">
+    <link rel="stylesheet" href="../styles.css?v=20261128-2">
   </head>
-  <body class="benshi-home subpage">
+  <body class="subpage">
     <main class="profile-page">
       <nav class="profile-nav" aria-label="Primary navigation">
+        <a class="nav-brand" href="../index.html">Arda Uzunoğlu</a>
         <a href="../index.html">home</a>
         <a class="active" href="./index.html">blog</a>
         <a href="../awards/index.html">more</a>
       </nav>
 
       <section class="blog-page" aria-labelledby="blog-title">
-        <h1 id="blog-title">Blog Posts</h1>
-        <p class="blog-intro">I (plan to) use this blog for a broad range of purposes, from technical work that is not fleshed out enough for a paper to my thoughts about an Alizade album.</p>
+        <h1 id="blog-title">blog</h1>
+        <!-- data-tags fixes which filters always appear, in this order, even before a post uses them. -->
+        <div class="blog-filters" role="group" aria-label="Filter posts by tag" data-tags="original, from my papers" hidden></div>
         <div class="blog-list">
           <!-- BLOG_ENTRIES_START -->
-          <a class="blog-entry" href="./information-parameter/index.html">
+          <a class="blog-entry" data-tags="original" href="./information-parameter/index.html">
             <div>
-              <h2>An Information Parameter is Worth A Harness</h2>
+              <h2>A Follow Up to Information Abundance Paradox</h2>
               <p>Reasoning, harnesses, and in-context learning is not sufficient to compensate for the lack of parametric knowledge in LLMs.</p>
+              <p class="post-tags"><span class="post-tag">original</span></p>
             </div>
             <time datetime="2026-10">Oct 2026</time>
           </a>
-          <a class="blog-entry" href="./interactive-line-chart/index.html">
-                                                                                                                                              <div>
-                                                                                                                                                <h2>Interactive Line Charts</h2>
-                                                                                                                                                <p>A small playground for building interactive figures into future posts.</p>
-                                                                                                                                              </div>
-                                                                                                                                              <time datetime="2026-08">Aug 2026</time>
-                                                                                                                                            </a>
           <!-- BLOG_ENTRIES_END -->
         </div>
+        <p class="blog-empty" hidden>No posts here yet.</p>
       </section>
     </main>
+    <script src="./blog-filter.js"></script>
   </body>
 </html>
