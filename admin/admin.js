@@ -330,7 +330,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${escapeHtml(post.title)} — Arda Uzunoğlu</title>
     <meta name="description" content="${escapeHtml(post.summary)}">
-    <link rel="stylesheet" href="../../styles.css?v=20261128-3">
+    <link rel="stylesheet" href="../../styles.css?v=20261129-1">
     <script>document.documentElement.classList.add('reader-locked');<\/script>
   </head>
   <body class="subpage" data-reader-protected>
