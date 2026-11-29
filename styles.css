@@ -357,7 +357,7 @@ a.paper-title:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem 1.1rem;
-  margin-top: 1.25rem;
+  margin-top: 0.5rem; /* same spot as the subtitle on the more page */
 }
 .blog-filters[hidden] { display: none; }
 
