@@ -402,6 +402,10 @@ a.paper-title:hover {
   letter-spacing: 0.01em;
 }
 
+/* With no page heading, the first section sits right under the nav rule: drop its own rule. */
+.more-section-first { margin-top: 2.5rem; }
+.more-section-first h2 { padding-top: 0; border-top: 0; }
+
 .section-kicker { margin: -0.5rem 0 1rem; color: var(--text-muted); font-size: 0.85rem; }
 
 .timeline-list { display: flex; flex-direction: column; gap: 0.85rem; }
@@ -420,6 +424,25 @@ a.paper-title:hover {
 .timeline-row span { margin-left: 0.5rem; color: var(--accent); }
 .timeline-row .sep { margin: 0 0.35rem; color: var(--text-muted); }
 .timeline-row p { margin: 0.15rem 0 0; color: var(--text-secondary); font-size: 0.85rem; }
+
+/* Collapsible "others" list under a timeline */
+.more-details { margin-top: 1.1rem; }
+.more-details summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  cursor: pointer;
+  list-style: none;
+  transition: color 0.15s ease;
+}
+.more-details summary::-webkit-details-marker { display: none; }
+.more-details summary::before { content: '+'; display: inline-block; width: 0.7em; }
+.more-details[open] summary::before { content: '\2212'; }
+.more-details summary:hover { color: var(--accent); }
+.more-details summary:focus-visible { outline: 1px dashed var(--accent); outline-offset: 3px; }
+.more-details > .timeline-list { margin-top: 0.85rem; }
 
 .misc-row {
   display: grid;
