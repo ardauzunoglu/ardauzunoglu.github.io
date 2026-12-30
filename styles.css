@@ -465,6 +465,59 @@ a.paper-title:hover {
 
 .misc-row p { margin: 0.45rem 0 0; font-size: 0.9rem; color: var(--text-secondary); }
 
+/* Publications page */
+.pubs-page .profile-page { max-width: 46rem; }
+.go-back { align-self: flex-start; color: var(--text-secondary); font-size: 0.95rem; }
+.go-back:hover { color: var(--accent); }
+
+.pubs-about { margin: -0.75rem 0 1.75rem; }
+.pubs-about p { margin: 0.6rem 0 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.65; }
+
+.cite-tracker { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem 3rem; margin-bottom: 2.25rem; }
+.cite-stats { display: flex; gap: 2.25rem; margin: 0; }
+.cite-stats div { display: flex; flex-direction: column-reverse; }
+.cite-stats dt { color: var(--text-muted); font-size: 0.85rem; line-height: 1.4; }
+.cite-stats dd { margin: 0; font-size: 1.75rem; line-height: 1.2; }
+.cite-years { display: flex; align-items: flex-end; gap: 0.9rem; margin: 0; padding: 0; list-style: none; }
+.cite-years li { display: flex; flex-direction: column; align-items: center; width: 2.25rem; font-size: 0.75rem; line-height: 1.4; }
+.cite-bar { width: 1.25rem; margin: 0.15rem 0 0.3rem; border-radius: 3px 3px 0 0; background: var(--accent); }
+.cite-bar-value { color: var(--text-secondary); }
+.cite-bar-year { color: var(--text-muted); }
+
+.pub-sort { margin: 0 0 1.5rem; color: var(--text-muted); font-size: 0.85rem; }
+.pub-list { display: flex; flex-direction: column; gap: 2rem; }
+.pub-entry > :last-child, .pub-entry .paper-venue { margin-bottom: 0; }
+.pub-entry .sep { margin: 0 0.5rem; color: var(--text-muted); }
+/* Same look as the .more-details summary */
+.cite-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-muted);
+  font: inherit;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+.cite-toggle::before { content: '+'; display: inline-block; width: 0.7em; }
+.cite-toggle[aria-expanded="true"]::before { content: '\2212'; }
+.cite-toggle:hover { color: var(--accent); }
+.cite-toggle:focus-visible { outline: 1px dashed var(--accent); outline-offset: 3px; }
+
+.cite-list {
+  margin: 0.75rem 0 0;
+  padding: 0 0 0 1.1rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+.cite-list li + li { margin-top: 0.35rem; }
+.cite-list a { color: var(--text-secondary); }
+.cite-list a:hover { color: var(--accent); }
+.cite-list span { margin-left: 0.35rem; }
+
 /* ==========================================================================
    Blog post
    ========================================================================== */
@@ -735,6 +788,7 @@ html.reader-locked .reader-gate { display: grid; min-height: 100vh; padding: 2re
   .misc-tag { max-width: 240px; }
   .news-list li, .timeline-row { grid-template-columns: 4.5rem minmax(0, 1fr); gap: 0.75rem; }
   .blog-entry { flex-direction: column; gap: 0.5rem; padding: 1.1rem 0; }
+  .cite-tracker { flex-wrap: wrap; }
   .blog-post { margin-top: 2rem; }
   .multi-figure-carousel { grid-template-columns: 1.55rem minmax(0, 1fr) 1.55rem; gap: 0.15rem; width: 100%; margin-left: 0; }
   .carousel-arrow { width: 1.55rem; height: 1.55rem; }

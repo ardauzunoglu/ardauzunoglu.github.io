@@ -1,0 +1,173 @@
+[
+  {
+    "arxiv": "2608.12218",
+    "title_html": "Context Scaling is <strong><em>No</em></strong> Free Lunch",
+    "authors": [
+      "Arda Uzunoglu",
+      "Benjamin Van Durme",
+      "Daniel Khashabi"
+    ],
+    "venue": "ICLR 2027",
+    "note": "",
+    "openalex": [
+      "W7202366059"
+    ],
+    "semantic_scholar": [
+      "ARXIV:2608.12218"
+    ]
+  },
+  {
+    "arxiv": "2611.03617",
+    "title_html": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
+    "authors": [
+      "Arda Uzunoglu",
+      "Mahler Revsine",
+      "Michael Schatz",
+      "Benjamin Van Durme",
+      "Mehrdad Farajtabar",
+      "Daniel Khashabi",
+      "Eric Nalisnick"
+    ],
+    "venue": "NeurIPS AI4Science Workshop 2026",
+    "note": "Oral",
+    "openalex": [
+      "W7225184581"
+    ],
+    "semantic_scholar": [
+      "ARXIV:2611.03617"
+    ]
+  },
+  {
+    "arxiv": "2509.25671",
+    "title_html": "The Flaw of Averages: Measuring Benchmark-Level Distributional Robustness",
+    "authors": [
+      "Arda Uzunoglu",
+      "Tianjian Li",
+      "Daniel Khashabi"
+    ],
+    "venue": "EMNLP 2026",
+    "note": "",
+    "openalex": [],
+    "semantic_scholar": [
+      "6fec1c9a28d51190edfff92f4b936d7ab31e0cf9",
+      "76b427f3a8656b1c0c0808e4ee2056a2753b5cc7"
+    ]
+  },
+  {
+    "arxiv": "2606.01000",
+    "title_html": "Trust Functions: Near-Lossless Weak-to-Strong Generalization by Learning When to Trust the Weak Teacher",
+    "authors": [
+      "Arda Uzunoglu",
+      "Alvin Zhang",
+      "Daniel Khashabi"
+    ],
+    "venue": "ICML 2026",
+    "note": "",
+    "openalex": [
+      "W7163201197"
+    ],
+    "semantic_scholar": [
+      "ARXIV:2606.01000"
+    ]
+  },
+  {
+    "arxiv": "2510.18135",
+    "title_html": "World-in-World: World Models in a Closed-Loop World",
+    "authors": [
+      "Jiahan Zhang",
+      "Muqing Jiang",
+      "Nanru Dai",
+      "Taiming Lu",
+      "Arda Uzunoglu",
+      "Shunchi Zhang",
+      "Yana Wei",
+      "Jiahao Wang",
+      "Vishal M. Patel",
+      "Paul Pu Liang",
+      "Daniel Khashabi",
+      "Cheng Peng",
+      "Rama Chellappa",
+      "Tianmin Shu",
+      "Alan Yuille",
+      "Yilun Du",
+      "Jieneng Chen"
+    ],
+    "venue": "ICLR 2026",
+    "note": "Oral",
+    "openalex": [
+      "W4416055186"
+    ],
+    "semantic_scholar": [
+      "ARXIV:2510.18135"
+    ]
+  },
+  {
+    "arxiv": "2410.18529",
+    "title_html": "Instructional Text Across Disciplines: A Survey of Representations, Downstream Tasks, and Open Challenges Toward Capable AI Agents",
+    "authors": [
+      "Abdulfattah Safa",
+      "Tamta Kapanadze",
+      "Arda Uzunoglu",
+      "Gözde Gül Şahin"
+    ],
+    "venue": "Computational Linguistics 2026",
+    "note": "",
+    "openalex": [
+      "W4404342075"
+    ],
+    "semantic_scholar": [
+      "ARXIV:2410.18529"
+    ]
+  },
+  {
+    "arxiv": "2407.07778",
+    "title_html": "WorldAPIs: The World Is Worth How Many APIs? A Thought Experiment",
+    "authors": [
+      "Jiefu Ou",
+      "Arda Uzunoglu",
+      "Benjamin Van Durme",
+      "Daniel Khashabi"
+    ],
+    "venue": "AAAI 2025",
+    "note": "",
+    "openalex": [
+      "W4409348052"
+    ],
+    "semantic_scholar": [
+      "ARXIV:2407.07778"
+    ]
+  },
+  {
+    "arxiv": "2403.03167",
+    "title_html": "PARADISE: Evaluating Implicit Planning Skills of Language Models with Procedural Warnings and Tips Dataset",
+    "authors": [
+      "Arda Uzunoglu",
+      "Abdalfatah Rashid Safa",
+      "Gözde Gül Şahin"
+    ],
+    "venue": "Findings of ACL 2024",
+    "note": "",
+    "openalex": [
+      "W4402670177"
+    ],
+    "semantic_scholar": [
+      "ARXIV:2403.03167"
+    ]
+  },
+  {
+    "arxiv": "2309.06698",
+    "title_html": "Benchmarking Procedural Language Understanding for Low-Resource Languages: A Case Study on Turkish",
+    "authors": [
+      "Arda Uzunoglu",
+      "Gözde Gül Şahin"
+    ],
+    "venue": "IJCNLP-AACL 2023",
+    "note": "",
+    "openalex": [
+      "W4392669798"
+    ],
+    "semantic_scholar": [
+      "ARXIV:2309.06698"
+    ]
+  }
+]

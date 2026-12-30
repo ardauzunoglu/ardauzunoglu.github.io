@@ -1,0 +1,47 @@
+name: Update citations
+
+on:
+  schedule:
+    - cron: '17 9 * * 1' # Mondays, 09:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: citations
+
+jobs:
+  update:
+    if: github.repository == 'ardauzunoglu/ardauzunoglu.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Look for new citations
+        env:
+          # Optional: both sources also work without a key, less reliably.
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+        run: python3 citations/update.py
+
+      - name: Commit the result
+        id: commit
+        run: |
+          git add citations/citations.csv citations/review.csv pubs/index.html
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update citations'
+          git pull --rebase
+          git push
+          echo 'pushed=true' >> "$GITHUB_OUTPUT"
+
+      # A push made by a workflow may not start a Pages build by itself.
+      - name: Publish the site
+        if: steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
